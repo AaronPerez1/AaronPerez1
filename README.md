@@ -1,5 +1,4 @@
 <h1 align="center">Hello World I'm, Aaron Perez</h1>
-<h3 align="center">I am currently a Junior in High School interested in Machine Learning and Python</h3>
 
 - 📫 How to reach me **AaronPerez.11.16@gmail.com**
 
