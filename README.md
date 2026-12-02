@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/UC%20Berkeley-EECS-003262?style=for-the-badge&logo=googlescholar&logoColor=FDB515" alt="UC Berkeley EECS"/>
-  <img src="https://img.shields.io/badge/Class%20of-Freshman-FDB515?style=for-the-badge" alt="Freshman"/>
+  <img src="https://img.shields.io/badge/Class%20of-2030-FDB515?style=for-the-badge" alt="Class of 2030"/>
 </p>
 
 ---
